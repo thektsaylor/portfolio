@@ -28,19 +28,19 @@ const LOGOS = [
   {
     name: "Cottage Hoop",
     letter: "A",
-    use: "Main logo. Best for the website header, storefront and booth signage, social media banners, and Homespun packaging like hang tags and towel bands.",
+    use: "Best for the website header, storefront and booth signage, social media banners, and Homespun packaging like hang tags and towel bands.",
     Art: HoopLogo,
   },
   {
     name: "Firefly Stamp",
     letter: "B",
-    use: "Workwear logo. Best for hat patches, left-chest and sleeve hits, stickers, and a rubber stamp for kraft bags and boxes.",
+    use: "Best for hat patches, left-chest and sleeve hits, stickers, and a rubber stamp for kraft bags and boxes.",
     Art: StampLogo,
   },
   {
     name: "SM Monogram",
     letter: "C",
-    use: "Small-space mark. Best for the social profile picture, website icon, and sew-in product labels.",
+    use: "Best for the social profile picture, website icon, and sew-in product labels.",
     Art: MonogramLogo,
   },
 ];
@@ -49,7 +49,7 @@ const PAIRS = [
   {
     name: "Mountain Capsules",
     letter: "D",
-    use: "Line-art mountains and a winding river inside a tall capsule. D1 has sun rays and the name arched around it, D2 has wave scales and the name stacked down the side. Best for hat patches, hang tags, and the website header.",
+    use: "Line-art mountains and a winding river inside a tall capsule. Best for hat patches, hang tags, and the website header.",
     arts: [
       { label: "D1", Art: CapsuleBadge },
       { label: "D2", Art: ArchWindow },
@@ -58,7 +58,7 @@ const PAIRS = [
   {
     name: "Mountain Stamps",
     letter: "E",
-    use: "Round stamps with two peaks and a river coming out of the valley. E1 is a one-color sunburst stamp, E2 is a solid clay seal with wave scales in the river. Best for a rubber stamp on kraft bags, stickers, and booth signs.",
+    use: "Round stamps with two peaks and a river coming out of the valley. Best for a rubber stamp on kraft bags, stickers, and booth signs.",
     arts: [
       { label: "E1", Art: SunburstStamp },
       { label: "E2", Art: SunSeal },
@@ -302,9 +302,6 @@ export function Proposal() {
               );
             })}
           </div>
-          <p className="pt-4 text-base text-[var(--sm-muted)]">
-            Or one of these mountain and river sets. Each set is two takes on the same idea.
-          </p>
           <div className="grid gap-5 md:grid-cols-2">
             {PAIRS.map(({ name, letter, use, arts }) => {
               const on = logo === name;
