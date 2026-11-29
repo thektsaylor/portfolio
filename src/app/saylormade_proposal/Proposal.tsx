@@ -9,7 +9,7 @@ import { SitemapDiagram } from "./SitemapDiagram";
 // the whole page is the form: she reacts right under each part, then hits send at the bottom.
 // it posts to Formspree (the site is static, so there's no server of its own).
 // paste the form id from formspree.io here, e.g. "xabcdwxy". until then the button says it isn't connected.
-const FORMSPREE_ID = "";
+const FORMSPREE_ID = "xkjradaz";
 // a shared Google Drive folder for photos of her work. leave "" to hide the link.
 const PHOTOS_URL = "";
 
