@@ -5,7 +5,7 @@ Brand + website proposal for SaylorMade. Lives at ktsaylor.com/saylormade_propos
 ## files
 
 - `page.tsx`: fonts, metadata, and the stripes. barely touched.
-- `Proposal.tsx`: all the words, and the form. the whole page is the form: a "Your take" box sits under each part, and one send button at the bottom posts everything to Formspree.
+- `Proposal.tsx`: all the words, and the form. the whole page is the form: a dashed feedback box sits under each part, and one send button at the bottom posts everything to Formspree.
 - `SitemapDiagram.tsx`: the website sitemap as one svg, generated from the brand board's sitemap.
 - `Logos.tsx`: the three logo concepts as inline svg, so their text uses the page fonts.
 - `saylormade.css`: tea towel background, flour sack stripes, stitch lines. this page only.

@@ -27,7 +27,7 @@ const LOGOS = [
   {
     name: "Cottage Hoop",
     letter: "A",
-    use: "Main logo. Best for the website header, storefront and booth signage, social media banners, and Homespun packaging like hang tags and towel bands.",
+    use: "Main logo. Goes anywhere: the website, signage, social media, and packaging.",
     Art: HoopLogo,
   },
   {
@@ -92,7 +92,7 @@ function Section({ id, kicker, title, children }: { id: string; kicker?: string;
 function YourTake({ children }: { children: ReactNode }) {
   return (
     <fieldset className="flex min-w-0 flex-col gap-4 rounded-2xl border-2 border-dashed border-[var(--sm-clay)] bg-[#fffdf9cc] p-5 sm:p-6">
-      <legend className="sm-badge px-2 text-xs text-[var(--sm-clay-text)]">Your take</legend>
+      <legend className="sr-only">Your feedback</legend>
       {children}
     </fieldset>
   );
@@ -186,7 +186,7 @@ export function Proposal() {
               is final. It&apos;s a direction for you to react to.
             </p>
             <p>
-              As you scroll, there&apos;s a <strong>Your take</strong> box under each part. Pick, check, or type as you go
+              As you scroll, there&apos;s a dashed box under each part. Pick, check, or type as you go
               (skip anything you&apos;re not sure about), then hit <strong>Send my feedback</strong> at the bottom.
             </p>
           </div>
@@ -361,7 +361,7 @@ export function Proposal() {
           </YourTake>
         </Section>
 
-        <Section id="website" kicker="The website" title="Every page on the new site">
+        <Section id="website" title="Every page on the new site">
           <div className="-mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0">
             <div className="min-w-[820px]">
               <SitemapDiagram />
@@ -373,7 +373,7 @@ export function Proposal() {
           </YourTake>
         </Section>
 
-        <Section id="switch" kicker="The website" title="The website switch">
+        <Section id="switch" title="The website switch">
           <p className="max-w-[680px] text-lg leading-relaxed">
             You already paid for Wix Premium through next year, so we keep it and move it to the new site instead of
             buying anything twice.
@@ -385,7 +385,7 @@ export function Proposal() {
           </ol>
         </Section>
 
-        <Section id="next" kicker="What happens next" title="Next steps">
+        <Section id="next" title="Next steps">
           <ol className="flex max-w-[760px] flex-col gap-3 text-base leading-relaxed">
             {NEXT.map(([b, rest], i) => (
               <li key={b} className="flex gap-3">
@@ -400,7 +400,7 @@ export function Proposal() {
           </ol>
         </Section>
 
-        <Section id="details" kicker="Last bits" title="A few details for the website">
+        <Section id="details" title="A few details for the website">
           <YourTake>
             <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-4">
               <Text label="Order minimum" name="minimum" placeholder="e.g. 12 pieces" />
