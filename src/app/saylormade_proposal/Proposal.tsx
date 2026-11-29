@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState, type FormEvent, type ReactNode } from "react";
 import { HoopLogo, MonogramLogo, StampLogo } from "./Logos";
+import { ArchWindow, CapsuleBadge, SunSeal, SunburstStamp } from "./MountainLogos";
 import { SitemapDiagram } from "./SitemapDiagram";
 
 // the whole page is the form: she reacts right under each part, then hits send at the bottom.
@@ -41,6 +42,27 @@ const LOGOS = [
     letter: "C",
     use: "Small-space mark. Best for the social profile picture, website icon, and sew-in product labels.",
     Art: MonogramLogo,
+  },
+];
+
+const PAIRS = [
+  {
+    name: "Mountain Capsules",
+    letter: "D",
+    use: "Line-art mountains and a winding river inside a tall capsule. D1 has sun rays and the name arched around it, D2 has wave scales and the name stacked down the side. Best for hat patches, hang tags, and the website header.",
+    arts: [
+      { label: "D1", Art: CapsuleBadge },
+      { label: "D2", Art: ArchWindow },
+    ],
+  },
+  {
+    name: "Mountain Stamps",
+    letter: "E",
+    use: "Round stamps with two peaks and a river coming out of the valley. E1 is a one-color sunburst stamp, E2 is a solid clay seal with wave scales in the river. Best for a rubber stamp on kraft bags, stickers, and booth signs.",
+    arts: [
+      { label: "E1", Art: SunburstStamp },
+      { label: "E2", Art: SunSeal },
+    ],
   },
 ];
 
@@ -280,8 +302,45 @@ export function Proposal() {
               );
             })}
           </div>
+          <p className="pt-4 text-base text-[var(--sm-muted)]">
+            Or one of these mountain and river sets. Each set is two takes on the same idea.
+          </p>
+          <div className="grid gap-5 md:grid-cols-2">
+            {PAIRS.map(({ name, letter, use, arts }) => {
+              const on = logo === name;
+              return (
+                <label
+                  key={name}
+                  className={`flex cursor-pointer flex-col items-center gap-3 rounded-2xl bg-[var(--sm-paper)] p-5 text-center ${
+                    on ? "border-[3px] border-[var(--sm-clay)] shadow-[0_0_0_4px_#f3dcd2]" : "border border-[var(--sm-line)]"
+                  }`}
+                >
+                  <input type="radio" name="logo" value={name} checked={on} onChange={() => setLogo(name)} className="sr-only" />
+                  <div className="grid w-full grid-cols-2 gap-3">
+                    {arts.map(({ label, Art }) => (
+                      <div key={label} className="flex flex-col items-center gap-1">
+                        <Art p={`logo-${label}`} />
+                        <span className="sm-badge text-sm tracking-[0.2em] text-[var(--sm-pine)]">{label}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <span className="text-lg font-bold">
+                    {letter} · {name}
+                  </span>
+                  <span className="text-[15px] leading-relaxed text-[var(--sm-muted)]">{use}</span>
+                  <span
+                    className={`mt-auto rounded-full px-4 py-1.5 text-sm font-bold ${
+                      on ? "bg-[var(--sm-clay)] text-[var(--sm-paper)]" : "border border-[var(--sm-line)] text-[var(--sm-muted)]"
+                    }`}
+                  >
+                    {on ? "My pick" : "Pick this set"}
+                  </span>
+                </label>
+              );
+            })}
+          </div>
           <YourTake>
-            <Text label="Notes (optional)" name="logo_notes" placeholder="Want to mix two? Tell me which parts." />
+            <Text label="Notes (optional)" name="logo_notes" placeholder="Picked a set? Tell me which one of the two you like more, or which parts to mix." />
           </YourTake>
         </Section>
 
