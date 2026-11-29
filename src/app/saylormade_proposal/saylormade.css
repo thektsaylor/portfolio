@@ -1,5 +1,6 @@
 /* SaylorMade proposal page only. tea towel background, flour sack stripes, running-stitch rules */
 .sm-page {
+  display: flow-root; /* keeps the towel stripe margins inside the page background */
   --sm-blush: #e8b9a6;
   --sm-ember: #d98b5f;
   --sm-clay: #b8674a;
@@ -36,11 +37,14 @@
 /* the feed-sack stripes: a thick band and a thin one */
 .sm-stripes {
   height: 21px;
+  margin-top: clamp(28px, 5vw, 56px); /* inset from the edge like a real towel */
   background:
     linear-gradient(var(--sm-clay), var(--sm-clay)) top / 100% 12px no-repeat,
     linear-gradient(var(--sm-clay), var(--sm-clay)) bottom / 100% 4px no-repeat;
 }
 .sm-stripes.flip {
+  margin-top: 0;
+  margin-bottom: clamp(28px, 5vw, 56px);
   background:
     linear-gradient(var(--sm-clay), var(--sm-clay)) top / 100% 4px no-repeat,
     linear-gradient(var(--sm-clay), var(--sm-clay)) bottom / 100% 12px no-repeat;
