@@ -91,7 +91,7 @@ function Section({ id, kicker, title, children }: { id: string; kicker?: string;
 // the feedback box that sits under each part of the proposal
 function YourTake({ children }: { children: ReactNode }) {
   return (
-    <fieldset className="flex min-w-0 flex-col gap-4 rounded-2xl border-2 border-dashed border-[var(--sm-clay)] bg-[var(--sm-paper)]/80 p-5 sm:p-6">
+    <fieldset className="flex min-w-0 flex-col gap-4 rounded-2xl border-2 border-dashed border-[var(--sm-clay)] bg-[#fffdf9cc] p-5 sm:p-6">
       <legend className="sm-badge px-2 text-xs text-[var(--sm-clay-text)]">Your take</legend>
       {children}
     </fieldset>
