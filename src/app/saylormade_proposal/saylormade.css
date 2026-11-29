@@ -1,0 +1,60 @@
+/* SaylorMade proposal page only. tea towel background, flour sack stripes, running-stitch rules */
+.sm-page {
+  --sm-blush: #e8b9a6;
+  --sm-ember: #d98b5f;
+  --sm-clay: #b8674a;
+  --sm-clay-text: #9a5239;
+  --sm-pine: #3f5b4a;
+  --sm-slate: #5e7b83;
+  --sm-stone: #a39a8c;
+  --sm-linen: #f4ede3;
+  --sm-ink: #2e2a26;
+  --sm-paper: #fffdf9;
+  --sm-line: #d9cdbd;
+  --sm-muted: #5a524a;
+  background: #f9f5ed url("/saylormade/towel.webp") repeat;
+  background-size: 600px 600px;
+  color: var(--sm-ink);
+  font-family: var(--font-sm-karla), sans-serif;
+}
+
+.sm-display {
+  font-family: var(--font-sm-fraunces), serif;
+  font-weight: 600;
+}
+
+.sm-badge {
+  font-family: var(--font-sm-marcellus), serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.sm-note {
+  font-family: var(--font-sm-caveat), cursive;
+}
+
+/* the feed-sack stripes: a thick band and a thin one */
+.sm-stripes {
+  height: 21px;
+  background:
+    linear-gradient(var(--sm-clay), var(--sm-clay)) top / 100% 12px no-repeat,
+    linear-gradient(var(--sm-clay), var(--sm-clay)) bottom / 100% 4px no-repeat;
+}
+.sm-stripes.flip {
+  background:
+    linear-gradient(var(--sm-clay), var(--sm-clay)) top / 100% 4px no-repeat,
+    linear-gradient(var(--sm-clay), var(--sm-clay)) bottom / 100% 12px no-repeat;
+}
+
+.sm-stitch {
+  border-top: 2px dashed var(--sm-clay);
+}
+
+.sm-page input:focus-visible,
+.sm-page textarea:focus-visible,
+.sm-page button:focus-visible,
+.sm-page a:focus-visible,
+.sm-page label:focus-within {
+  outline: 3px solid var(--sm-ember);
+  outline-offset: 2px;
+}
