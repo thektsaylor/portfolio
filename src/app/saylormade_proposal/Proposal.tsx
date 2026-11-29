@@ -266,7 +266,7 @@ export function Proposal() {
               The logos, textures, and toile below are rough mock-ups to show a direction. Once you pick what you like,
               the artwork gets redrawn as finished, original art. Some pieces (the fireflies, acorns, and thistles) are
               Adobe Stock art, and Adobe Stock&apos;s license doesn&apos;t allow stock art inside a logo or trademark,
-              so those get redrawn no matter what. The cottage and barn are my own sketches. Stock art can work in
+              so those get redrawn no matter what. The cottage, the barn, and the mountain and river logos are my own drawings. Stock art can work in
               packaging and patterns, but printing it on products you sell can need an extended license, so we&apos;ll
               check each file before it goes anywhere.
             </p>
@@ -274,7 +274,7 @@ export function Proposal() {
         </aside>
 
         <Section id="logos" title="Logos">
-          <p className="text-base text-[var(--sm-muted)]">Tap the one that feels most like SaylorMade.</p>
+          <p className="text-base text-[var(--sm-muted)]">Tap the one that feels most like SaylorMade. Pick a single logo or one of the sets below them.</p>
           <div className="grid gap-5 md:grid-cols-3">
             {LOGOS.map(({ name, letter, use, Art }) => {
               const on = logo === name;
@@ -380,7 +380,7 @@ export function Proposal() {
               </div>
             ))}
           </div>
-          <p className="text-sm text-[var(--sm-muted)]">All four are free Google Fonts, licensed for commercial use.</p>
+          <p className="text-sm text-[var(--sm-muted)]">All four are free Google Fonts, licensed for commercial use. The script on the Cottage Hoop is Pacifico, also a free Google Font, used only in that logo.</p>
           <YourTake>
             <Pills label="The curly “d” in Made" name="fonts" options={["Keep it", "Make it plainer"]} value={d} onChange={setD} />
             <Text label="Notes (optional)" name="font_notes" placeholder="Anything you'd change?" />
