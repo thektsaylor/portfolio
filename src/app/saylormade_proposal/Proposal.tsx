@@ -27,7 +27,7 @@ const LOGOS = [
   {
     name: "Cottage Hoop",
     letter: "A",
-    use: "Main logo. Goes anywhere: the website, signage, social media, and packaging.",
+    use: "Main logo. Best for the website header, storefront and booth signage, social media banners, and Homespun packaging like hang tags and towel bands.",
     Art: HoopLogo,
   },
   {
@@ -246,7 +246,7 @@ export function Proposal() {
               Adobe Stock art, and Adobe Stock&apos;s license doesn&apos;t allow stock art inside a logo or trademark,
               so those get redrawn no matter what. The cottage and barn are my own sketches. Stock art can work in
               packaging and patterns, but printing it on products you sell can need an extended license, so we&apos;ll
-              check each file before it goes on towels or aprons.
+              check each file before it goes anywhere.
             </p>
           </div>
         </aside>
