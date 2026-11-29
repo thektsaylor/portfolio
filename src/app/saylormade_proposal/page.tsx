@@ -7,7 +7,7 @@ import "./saylormade.css";
 // plus the images in public/saylormade and the header + CSP line in vercel.json.
 // the page itself is the feedback form: see Proposal.tsx.
 
-const fraunces = Fraunces({ subsets: ["latin"], style: ["normal", "italic"], variable: "--font-sm-fraunces" });
+const fraunces = Fraunces({ subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"], variable: "--font-sm-fraunces" });
 const marcellus = Marcellus_SC({ subsets: ["latin"], weight: "400", variable: "--font-sm-marcellus" });
 const karla = Karla({ subsets: ["latin"], variable: "--font-sm-karla" });
 const caveat = Caveat({ subsets: ["latin"], variable: "--font-sm-caveat" });
