@@ -337,7 +337,7 @@ export function Proposal() {
             })}
           </div>
           <YourTake>
-            <Text label="Notes (optional)" name="logo_notes" placeholder="Picked a set? Tell me which one of the two you like more, or which parts to mix." />
+            <Text label="Notes (optional)" name="logo_notes" placeholder="Want to mix two? Tell me which parts." />
           </YourTake>
         </Section>
 
