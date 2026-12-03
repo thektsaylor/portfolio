@@ -18,6 +18,10 @@ s, n = re.subn(r'<div class="logo-ph" style="[^"]*"><img alt="Luxi Loo Rentals" 
                '<div class="logo-ph">Client logo', s, count=1)
 assert n == 1, "logo not found"
 
+# The site's CSP blocks data: fonts, so use the DM Sans file hosted with the dashboard.
+s = re.sub(r"src: url\(data:font/woff2;base64,[A-Za-z0-9+/=]+\) format\('woff2'\)",
+           "src: url(/dashboard_report/vendor/fonts/dm-sans-latin.woff2) format('woff2')", s)
+
 swaps = [
     ("Justin and Rilee Campbell", "its two owners"),
     ("yours is (479) 310-0791", "yours is the one on your Google profile"),
