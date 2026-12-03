@@ -18,7 +18,7 @@
     const r = REPORTS.find(x => x.month === month) || REPORTS[0];
     sel.value = r.month;
     title.textContent = r.label;
-    const url = "/dashboard_report/reports/" + r.month + "/index.html";
+    const url = "/dashboard_report/reports/" + r.month;
     open.href = url;
     if (frame.getAttribute("src") !== url) frame.src = url;
   }

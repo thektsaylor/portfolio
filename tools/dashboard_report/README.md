@@ -4,7 +4,7 @@ Anonymized client SEO dashboard with a Monthly report tab. Lives at ktsaylor.com
 
 ## files
 
-- `public/dashboard_report/`: the whole page, plain static files. `index.html` is the dashboard, `heat-map.html` the interactive heat map, `reports/<yyyy-mm>/index.html` one monthly report each.
+- `public/dashboard_report/`: the whole page, plain static files. `index.html` is the dashboard, `heat-map.html` the interactive heat map (served at `/dashboard_report/heat-map`), `reports/<yyyy-mm>/index.html` one monthly report each (served at `/dashboard_report/reports/<yyyy-mm>`). Vercel serves `.html` files without the extension, so link to them that way.
 - `public/dashboard_report/vendor/`: d3 7.8.5 and the DM Sans font, hosted here because the site's CSP blocks outside scripts and fonts.
 - `vercel.json`: `/dashboard_report` rewrites to its `index.html`, and these pages get their own headers: same as the rest of the site, except `frame-ancestors 'self'` and `X-Frame-Options: SAMEORIGIN` so the Monthly report tab can show the report in a frame, plus `X-Robots-Tag: noindex`.
 
