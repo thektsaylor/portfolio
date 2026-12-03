@@ -104,7 +104,7 @@ export const projects: Project[] = [
     site: { screenshot: "/projects/restroom-rentals-home.webp" },
     links: [
       { label: "Visit site", href: "https://luxi-loo-rentals-dywrqbman-seo-pro-plan.vercel.app/" },
-      { label: "View dashboard draft", href: "https://luxi-dashboard-draft.vercel.app" },
+      { label: "View dashboard draft", href: "https://luxi-dashboard-draft-kt.vercel.app" },
     ],
   },
   {
