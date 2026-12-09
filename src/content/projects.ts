@@ -94,6 +94,17 @@ export const projects: Project[] = [
     ],
   },
   {
+    title: "Client Rank Dashboard",
+    category: "Data",
+    year: "2026",
+    summary:
+      "A live rank dashboard for local SEO clients: keyword positions on Google and the Map pack, a keyword map of what ranks where, map rank across the service area, competitors, AI answers, and a site audit, with a monthly report view for the client. Shown with sample data.",
+    tools: ["DataForSEO", "D3.js", "Data visualization", "Local SEO"],
+    image: "/projects/client-dashboard.webp",
+    site: { screenshot: "/projects/client-dashboard.webp" },
+    links: [{ label: "View dashboard", href: "/dashboard_report" }],
+  },
+  {
     title: "Restroom Trailer Rentals",
     category: "Web",
     year: "2026",
@@ -102,10 +113,7 @@ export const projects: Project[] = [
     tools: ["Web design", "UX writing", "Local SEO", "Vercel"],
     image: "/projects/restroom-rentals-home.webp",
     site: { screenshot: "/projects/restroom-rentals-home.webp" },
-    links: [
-      { label: "Visit site", href: "https://luxi-loo-rentals-dywrqbman-seo-pro-plan.vercel.app/" },
-      { label: "View dashboard draft", href: "/dashboard_report" },
-    ],
+    links: [{ label: "Visit site", href: "https://luxi-loo-rentals-dywrqbman-seo-pro-plan.vercel.app/" }],
   },
   {
     title: "Freight Logistics Company",

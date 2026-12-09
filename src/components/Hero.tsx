@@ -7,11 +7,6 @@ import { JumpButtons } from "./JumpButtons";
 export function Hero() {
   return (
     <section id="top" className="hero-paper mx-auto max-w-6xl px-5 pt-10 pb-10 sm:px-8 sm:pb-8">
-      {/* phones only: the nav is too narrow for this, so it sits above the portrait */}
-      <p className="text-center text-xs tracking-[0.2em] text-muted uppercase sm:hidden">
-        Open to UX &amp; MarTech roles
-      </p>
-
       {/* phones: portrait on top. lg+: floats right as an instax print, headline wraps it (.arch-wrap) */}
       <div className="mt-6 sm:mt-10 lg:mt-12">
         <div className="arch-wrap mx-auto mb-10 w-full max-w-[11rem] sm:max-w-[13rem] lg:float-right lg:mb-0 lg:ml-6 lg:max-w-[16.5rem]">
