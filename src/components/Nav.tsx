@@ -10,11 +10,8 @@ export function Nav({ home = "#top" }: { home?: string }) {
           <span className="text-leaf">.</span>
         </a>
         {/* centered between the name and the right side */}
-        <span className="hidden text-xs tracking-[0.2em] text-muted uppercase md:block">Design · Data</span>
+        <span className="hidden text-xs tracking-[0.2em] text-muted uppercase md:block">UX · MarTech</span>
         <div className="col-start-3 flex items-center gap-6 justify-self-end">
-          <span className="hidden text-xs tracking-[0.2em] text-muted uppercase sm:block">
-            Open to UX &amp; MarTech roles
-          </span>
           <a
             href={site.resume}
             download
