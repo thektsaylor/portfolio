@@ -7,7 +7,7 @@ import { SectionHead } from "./SectionHead";
 
 // which cards sit in the lower right column on desktop. picked by card height so
 // both columns end close together (SEO is the tall one)
-const rightColumn = new Set(["CatHead Biscuits", "SEO Performance Dashboards"]);
+const rightColumn = new Set(["CatHead Biscuits", "SEO Performance Dashboards", "Freight Logistics Company"]);
 
 export function Work() {
   return (
