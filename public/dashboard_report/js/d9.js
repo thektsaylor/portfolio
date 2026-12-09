@@ -7,8 +7,8 @@
   const pick = document.querySelector(".sc-pick");
   const sel = document.getElementById("mr-pick");
   const frame = document.getElementById("mr-frame");
-  const open = document.getElementById("mr-open");
   const title = document.getElementById("mr-title");
+  const foot = document.querySelector(".sc-in > .sc-foot, .sc > .sc-foot, .sc-foot");
   REPORTS.forEach(r => sel.add(new Option(r.label, r.month)));
 
   function fit() {
@@ -19,7 +19,6 @@
     sel.value = r.month;
     title.textContent = r.label;
     const url = "/dashboard_report/reports/" + r.month;
-    open.href = url;
     if (frame.getAttribute("src") !== url) frame.src = url;
   }
   frame.addEventListener("load", () => {
@@ -37,6 +36,8 @@
     document.getElementById("page-report").hidden = true;
     page.hidden = false;
     pick.hidden = true;
+    // the framed report ends with its own footer, so hide the dashboard's to avoid two
+    foot.hidden = true;
     others.forEach(t => t.setAttribute("aria-selected", "false"));
     tab.setAttribute("aria-selected", "true");
     load(month);
@@ -44,6 +45,7 @@
   }
   function hide() {
     page.hidden = true;
+    foot.hidden = false;
     tab.setAttribute("aria-selected", "false");
     if (location.hash.startsWith("#monthly")) history.replaceState(null, "", location.pathname);
   }

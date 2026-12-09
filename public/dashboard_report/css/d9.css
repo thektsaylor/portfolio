@@ -1,6 +1,6 @@
 .sc .mr-head{flex-direction:row;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
 .mr-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .mr-ctl select{font:600 14px/1 "DM Sans",sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 16px;cursor:pointer}
-.mr-open{font:600 14px/1 "DM Sans",sans-serif;color:var(--blue);text-decoration:none;padding:11px 4px}
-.mr-open:hover{text-decoration:underline}
+
+
 .mr-frame{display:block;width:100%;min-height:80vh;border:0;border-radius:24px;background:#fff;box-shadow:0 0 0 1px var(--line)}
